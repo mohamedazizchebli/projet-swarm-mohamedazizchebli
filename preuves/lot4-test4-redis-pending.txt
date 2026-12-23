@@ -1,0 +1,6 @@
+16:26:33 (worker1 drainée à 16:26:23)
+monapp_redis.1   Pending 9 seconds ago
+ERROR: "no suitable node (scheduling constraints not satisfied on 2 nodes; 1 node not available for new tasks)"
+curl : Conteneur 1a0050403afa : base Redis injoignable
+Erreurs 503 de 16:26:27 à 16:26:58 ; bilan : 120 / 453
+Compteur avant : 1679, après retour de worker1 : 1986

@@ -1,0 +1,7 @@
+ID             NAME           IMAGE                       NODE       DESIRED STATE   CURRENT STATE           ERROR     PORTS
+x5hpbdx7idl7   monapp_app.1   127.0.0.1:5000/monapp:2.0   manager1   Running         Running 6 minutes ago             
+rqym91305rn1   monapp_app.2   127.0.0.1:5000/monapp:2.0   worker1    Running         Running 8 minutes ago             
+n2ql5gcsoq83   monapp_app.3   127.0.0.1:5000/monapp:2.0   manager1   Running         Running 6 minutes ago             
+ID             NAME           IMAGE               NODE       DESIRED STATE   CURRENT STATE            ERROR     PORTS
+zlm0hzmjh26z   monapp_web.1   nginx:1.27-alpine   worker1    Running         Running 14 minutes ago             
+t3a072cj7ymp   monapp_web.2   nginx:1.27-alpine   manager1   Running         Running 46 minutes ago             

@@ -1,0 +1,14 @@
+# Preuve lot 2 : docker pull depuis worker2
+$ docker pull 127.0.0.1:5000/monapp:2.0
+2.0: Pulling from monapp
+c5593f54ba5d: Download complete
+b33579bdfd5b: Pull complete
+bff40048ece6: Pull complete
+2f613180859c: Pull complete
+Digest: sha256:dbb8d7747b49437c43caf2194dd5bd8344817c40a1556b29bb82959efb10475a
+Status: Downloaded newer image for 127.0.0.1:5000/monapp:2.0
+127.0.0.1:5000/monapp:2.0
+
+$ docker image ls 127.0.0.1:5000/monapp
+IMAGE                       ID             DISK USAGE   CONTENT SIZE
+127.0.0.1:5000/monapp:2.0   dbb8d7747b49        201MB           49MB

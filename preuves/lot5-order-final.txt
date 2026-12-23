@@ -1,0 +1,5 @@
+start-first
+ID             NAME           IMAGE                       NODE      DESIRED STATE   CURRENT STATE                ERROR     PORTS
+uv3u03488zmv   monapp_app.1   127.0.0.1:5000/monapp:2.1   worker1   Running         Running about a minute ago             
+paw67lafwcup   monapp_app.2   127.0.0.1:5000/monapp:2.1   worker2   Running         Running 2 minutes ago                  
+vlk62in7g4bh   monapp_app.3   127.0.0.1:5000/monapp:2.1   worker2   Running         Running 2 minutes ago                  

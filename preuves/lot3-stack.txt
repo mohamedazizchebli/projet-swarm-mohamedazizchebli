@@ -1,0 +1,8 @@
+ID             NAME           MODE         REPLICAS               IMAGE                       PORTS
+mym6mxmdwvgo   monapp_app     replicated   3/3                    127.0.0.1:5000/monapp:2.0   
+cnf3ch4gu4qb   monapp_redis   replicated   1/1                    redis:7-alpine              
+g768ulje2po3   monapp_web     replicated   2/2 (max 1 per node)   nginx:1.27-alpine           *:8080->80/tcp
+ID             NAME           IMAGE                       NODE       DESIRED STATE   CURRENT STATE           ERROR     PORTS
+j43akysyq3oo   monapp_app.1   127.0.0.1:5000/monapp:2.0   worker2    Running         Running 6 minutes ago             
+aq0knw25gdwo   monapp_app.2   127.0.0.1:5000/monapp:2.0   worker2    Running         Running 6 minutes ago             
+twmdxo1jryx9   monapp_app.3   127.0.0.1:5000/monapp:2.0   manager1   Running         Running 6 minutes ago             

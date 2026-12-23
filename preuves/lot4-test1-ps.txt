@@ -1,0 +1,5 @@
+ID             NAME               IMAGE                       NODE       DESIRED STATE   CURRENT STATE               ERROR                         PORTS
+j43akysyq3oo   monapp_app.1       127.0.0.1:5000/monapp:2.0   worker2    Running         Running 22 minutes ago                                    
+aq0knw25gdwo   monapp_app.2       127.0.0.1:5000/monapp:2.0   worker2    Running         Running 22 minutes ago                                    
+kgh2se4zfjmx   monapp_app.3       127.0.0.1:5000/monapp:2.0   worker1    Running         Running 56 seconds ago                                    
+twmdxo1jryx9    \_ monapp_app.3   127.0.0.1:5000/monapp:2.0   manager1   Shutdown        Failed about a minute ago   "task: non-zero exit (137)"   

@@ -1,0 +1,5 @@
+$ docker exec <redis> redis-cli ping
+NOAUTH Authentication required.
+
+$ docker exec <redis> sh -c 'redis-cli -a "$(cat /run/secrets/redis_password)" ping'
+PONG

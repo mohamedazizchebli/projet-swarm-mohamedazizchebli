@@ -1,0 +1,18 @@
+rollback_completed
+ID             NAME               IMAGE                       NODE       DESIRED STATE   CURRENT STATE             ERROR                              PORTS
+jcvpo849n5wc   monapp_app.1       127.0.0.1:5000/monapp:2.1   manager1   Running         Running 5 minutes ago                                        
+rx17g0rv6zy4    \_ monapp_app.1   127.0.0.1:5000/monapp:2.0   worker1    Shutdown        Shutdown 5 minutes ago                                       
+x5hpbdx7idl7    \_ monapp_app.1   127.0.0.1:5000/monapp:2.0   manager1   Shutdown        Shutdown 19 minutes ago                                      
+rtb2favwrohj    \_ monapp_app.1   127.0.0.1:5000/monapp:2.0   worker2    Shutdown        Failed 6 hours ago        "task: non-zero exit (255)"        
+j43akysyq3oo    \_ monapp_app.1   127.0.0.1:5000/monapp:2.0   worker2    Shutdown        Shutdown 6 hours ago                                         
+cfil3rb8hg6m   monapp_app.2       127.0.0.1:5000/monapp:2.1   worker2    Running         Running 6 minutes ago                                        
+cdw5jgllp7am    \_ monapp_app.2   127.0.0.1:5000/monapp:2.0   manager1   Shutdown        Shutdown 5 minutes ago                                       
+v72gcr9twjo7    \_ monapp_app.2   127.0.0.1:5000/monapp:2.0   worker2    Shutdown        Failed 13 minutes ago     "task: non-zero exit (255)"        
+ne56sx0o9iso    \_ monapp_app.2   127.0.0.1:5000/monapp:2.0   worker2    Shutdown        Shutdown 4 hours ago                                         
+aq0knw25gdwo    \_ monapp_app.2   127.0.0.1:5000/monapp:2.0   worker2    Shutdown        Shutdown 6 hours ago                                         
+j1bcenryw4ms   monapp_app.3       127.0.0.1:5000/monapp:2.2   worker1    Shutdown        Shutdown 52 seconds ago                                      
+n6k6t15v2jqy    \_ monapp_app.3   127.0.0.1:5000/monapp:2.2   worker1    Shutdown        Failed 54 seconds ago     "task: non-zero exit (137): do…"   
+nl19qlege52f    \_ monapp_app.3   127.0.0.1:5000/monapp:2.1   worker2    Running         Running 6 minutes ago                                        
+owesm3kg9y2t    \_ monapp_app.3   127.0.0.1:5000/monapp:2.0   worker1    Shutdown        Shutdown 6 minutes ago                                       
+27qxd625soad    \_ monapp_app.3   127.0.0.1:5000/monapp:2.0   worker2    Shutdown        Failed 6 hours ago        "task: non-zero exit (255)"        
+Salut depuis le conteneur 6fc6202fef75 (version 2.1) - visites : 3070

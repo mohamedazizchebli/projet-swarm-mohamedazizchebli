@@ -1,0 +1,4 @@
+ID             NAME           IMAGE                       NODE       DESIRED STATE   CURRENT STATE           ERROR     PORTS
+jcvpo849n5wc   monapp_app.1   127.0.0.1:5000/monapp:2.1   manager1   Running         Running 3 minutes ago             
+cfil3rb8hg6m   monapp_app.2   127.0.0.1:5000/monapp:2.1   worker2    Running         Running 4 minutes ago             
+nl19qlege52f   monapp_app.3   127.0.0.1:5000/monapp:2.1   worker2    Running         Running 4 minutes ago             

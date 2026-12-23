@@ -1,0 +1,5 @@
+ID             NAME           MODE         REPLICAS               IMAGE                       PORTS
+tnmxjba7u0or   monapp_app     replicated   3/3                    127.0.0.1:5000/monapp:2.1   
+xan1rvw98g70   monapp_redis   replicated   1/1                    redis:7-alpine              
+qz3d7zbu1c96   monapp_web     replicated   2/2 (max 1 per node)   nginx:1.27-alpine           *:8080->80/tcp
+Salut depuis le conteneur 00fe6de9d402 (version 2.1) - visites : 3558
