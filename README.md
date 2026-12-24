@@ -1,4 +1,3 @@
-<img width="1837" height="940" alt="image" src="https://github.com/user-attachments/assets/146c05e6-4561-4a26-8848-ba66b221d65e" /># Projet Docker Swarm : monapp en haute disponibilité
 
 **Vidéo de démonstration : https://drive.google.com/file/d/11ESm-pGzov_nt6ZdqCFsU6Ti9nv06tkq/view?usp=sharing
 
